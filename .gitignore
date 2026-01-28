@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Outputs
+*.png
+*.mp4
+
+# IDE
+.vscode/
+.idea/
+
+# Large data files
+data/
